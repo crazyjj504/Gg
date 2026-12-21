@@ -1,0 +1,16 @@
+{
+  "name": "nexus-utility-quest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android/Meta Quest WebView shell for Nexus Utility",
+  "scripts": {
+    "build": "mkdir -p www && cp index.html www/index.html"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
