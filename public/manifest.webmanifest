@@ -1,0 +1,10 @@
+{
+  "name": "Nexus Utility",
+  "short_name": "Nexus",
+  "description": "VR-first utility hub prototype for Meta Quest (demo mode).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#15181c",
+  "theme_color": "#15181c",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
